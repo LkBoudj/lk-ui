@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LK UI Examples</title>
+  </head>
+
+  <body>
+    <h1>LK UI</h1>
+    <h2>test</h2>
+    <p>Component examples will appear here.</p>
+    <button id="save-button">Save</button>
+    <script type="module">
+      import { Button } from "../src/index.js";
+
+      const saveButton = new Button("#save-button", {
+        loadingText: "Saving...",
+
+        onClick(event, button) {
+          console.log("Save started");
+
+          button.setLoading(true);
+
+          setTimeout(() => {
+            button.setText("Saved");
+            button.setLoading(false);
+          }, 2000);
+        },
+      }).init();
+      saveButton.enable();
+      saveButton.setLoading(true);
+      saveButton.setText("Update");
+      saveButton.setLoading(false);
+      saveButton.destroy();
+      saveButton.init();
+    </script>
+  </body>
+</html>
