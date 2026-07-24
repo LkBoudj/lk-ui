@@ -1,0 +1,34 @@
+{
+  "name": "lk-ui",
+  "version": "1.0.0",
+  "description": "A lightweight and accessible UI component library built with Vanilla JavaScript.",
+  "main": "src/index.js",
+  "exports":{
+    ".":"./src/index.js"
+  },
+  "directories": {
+    "example": "examples",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LkBoudj/lk-ui.git"
+  },
+  "keywords": [
+    "javascript",
+    "vanilla-javascript",
+    "ui-library",
+    "components",
+    "accessibility"
+  ],
+  "author": "Lakhdar Boudjahfa",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/LkBoudj/lk-ui/issues"
+  },
+  "homepage": "https://github.com/LkBoudj/lk-ui#readme"
+}
